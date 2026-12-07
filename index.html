@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>달빛랩 · 쓸모 있는 도구들을 한곳에</title>
+<meta name="description" content="핫딜부터 경품 레이더, 집중을 돕는 소리와 자장가까지. 가입 없이 링크 하나로 바로 쓰는 네 가지 작은 도구를 한곳에 모았습니다.">
+<meta name="theme-color" content="#F7F2EA">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="달빛랩">
+<meta property="og:title" content="달빛랩 · 쓸모 있는 도구들을 한곳에">
+<meta property="og:description" content="핫딜, 경품, 집중 사운드, 자장가. 가입 없이 바로 쓰는 네 가지 도구.">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="./styles.css">
+<script>
+  /* 저장된 테마를 첫 페인트 전에 적용해 깜빡임을 막습니다. */
+  (function () {
+    try {
+      var saved = localStorage.getItem('dalbitlab.theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#services">서비스로 바로가기</a>
+
+<div class="page">
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="./" aria-label="달빛랩 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M22.6 20.9A10.2 10.2 0 0 1 11.1 9.4a10.2 10.2 0 1 0 11.5 11.5Z" fill="currentColor"/>
+            <path d="m24.4 8.2.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z" fill="currentColor" opacity=".75"/>
+          </svg>
+        </span>
+        <span class="brand-txt">
+          <b data-site-name>달빛랩</b>
+          <em data-site-en>DALBIT LAB</em>
+        </span>
+      </a>
+
+      <nav class="top-actions" aria-label="포털 도구">
+        <button class="fav-filter" id="favFilter" type="button" aria-pressed="false" title="즐겨찾기만 보기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 .9 5.7-5-2.7-5 2.7.9-5.7-4.1-4 5.7-.8L12 3.6Z"/></svg>
+          <span>즐겨찾기</span>
+          <b id="favCount" hidden>0</b>
+        </button>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="다크/라이트 전환">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>매일 꺼내 쓰는 작은 도구들</p>
+      <h1 id="heroTitle">쓸모 있는 것들을,<br><em>한곳에</em> 모았습니다.</h1>
+      <p class="lede">오늘 살 것부터 받을 경품, 집중이 필요한 순간의 소리까지.<br class="br-desk">회원가입도 앱 설치도 없이, 링크 하나로 바로 시작합니다.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#services">서비스 둘러보기
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+        <a class="btn ghost" href="#about">어떤 곳인가요</a>
+      </div>
+      <ul class="facts" aria-label="포털 요약">
+        <li><b>4</b><span>개의 서비스</span></li>
+        <li><b>1</b><span>번의 클릭</span></li>
+        <li><b>0</b><span>번의 가입</span></li>
+      </ul>
+      <div class="hero-moon" aria-hidden="true">
+        <svg class="moon-svg" viewBox="0 0 360 360" fill="none">
+          <defs>
+            <linearGradient id="moonFill" x1="96" y1="70" x2="268" y2="300" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFFDF4"/><stop offset=".52" stop-color="#F0D7A0"/><stop offset="1" stop-color="#CFA96A"/>
+            </linearGradient>
+            <radialGradient id="moonHalo" cx="0.46" cy="0.44" r="0.54">
+              <stop stop-color="#E3BF7C" stop-opacity=".30"/><stop offset=".62" stop-color="#E3BF7C" stop-opacity=".10"/><stop offset="1" stop-color="#E3BF7C" stop-opacity="0"/>
+            </radialGradient>
+            <mask id="moonCut">
+              <rect width="360" height="360" fill="#fff"/>
+              <circle cx="231" cy="127" r="112" fill="#000"/>
+            </mask>
+          </defs>
+          <circle cx="180" cy="180" r="180" fill="url(#moonHalo)"/>
+          <circle cx="180" cy="180" r="146" stroke="currentColor" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 10"/>
+          <g mask="url(#moonCut)">
+            <circle cx="180" cy="184" r="112" fill="url(#moonFill)"/>
+            <circle cx="180" cy="184" r="112" stroke="#9A7430" stroke-opacity=".22" stroke-width="1.2"/>
+          </g>
+        </svg>
+        <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span><span class="star s4"></span>
+      </div>
+    </section>
+
+    <!-- 최근 방문 -->
+    <section class="recent" id="recent" aria-labelledby="recentTitle" hidden>
+      <div class="recent-in">
+        <h2 id="recentTitle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>
+          최근 방문
+        </h2>
+        <ul class="recent-list" id="recentList"></ul>
+        <button class="recent-clear" id="recentClear" type="button">기록 지우기</button>
+      </div>
+    </section>
+
+    <!-- 서비스 -->
+    <section class="services" id="services" aria-labelledby="servicesTitle">
+      <div class="sec-head">
+        <div class="sec-title">
+          <p class="eyebrow">SERVICES</p>
+          <h2 id="servicesTitle">지금 열려 있는 서비스</h2>
+          <p class="sub">카드를 누르면 새 창에서 열립니다. 별을 눌러 자주 쓰는 도구를 표시해 두세요.</p>
+        </div>
+        <div class="sec-tools">
+          <label class="search" for="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="search" type="search" placeholder="서비스 검색" autocomplete="off" spellcheck="false" aria-label="서비스 검색">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <div class="view-tabs" role="group" aria-label="보기 필터">
+            <button type="button" class="tab is-active" data-view="all" aria-pressed="true">전체</button>
+            <button type="button" class="tab" data-view="fav" aria-pressed="false">즐겨찾기</button>
+            <button type="button" class="tab" data-view="recent" aria-pressed="false">최근 방문</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <!-- 01 장바구니털이범 -->
+        <article class="card" data-id="jangbaguni" data-name="장바구니털이범" data-tags="쇼핑 핫딜 최저가 쿠팡 토스 쇼츠" style="--c:#C0602C;--c-soft:#F3E0D2" tabindex="-1">
+          <a class="card-hit" href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener" aria-label="장바구니털이범 새 창에서 열기"></a>
+          <div class="card-top">
+            <span class="num">01</span>
+            <button class="star" type="button" aria-pressed="false" aria-label="장바구니털이범 즐겨찾기" data-fav="jangbaguni">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 .9 5.7-5-2.7-5 2.7.9-5.7-4.1-4 5.7-.8L12 3.6Z"/></svg>
+            </button>
+          </div>
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1 11h-11l-1-11Z"/><path d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7"/><path d="M9.5 12.5h5"/></svg>
+          </span>
+          <h3>장바구니털이범</h3>
+          <p class="en">JANGBAGUNI · HOT DEAL HUB</p>
+          <p class="desc">쇼츠에서 본 그 상품, 번호만 누르면 쿠팡·토스쇼핑 최저가로 바로 이동합니다. 매일 아침 새 번호로 업데이트.</p>
+          <ul class="tags"><li>쇼핑</li><li>핫딜</li><li>매일 9시 갱신</li></ul>
+          <span class="go">바로 열기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </article>
+
+        <!-- 02 경품 레이더 -->
+        <article class="card" data-id="radar" data-name="경품 레이더" data-tags="경품 퀴즈 체험단 혜택 마감임박 응모" style="--c:#B0453A;--c-soft:#F4DCD8" tabindex="-1">
+          <a class="card-hit" href="https://yougyeom0-blip.github.io/giveaway-radar/" target="_blank" rel="noopener" aria-label="경품 레이더 새 창에서 열기"></a>
+          <div class="card-top">
+            <span class="num">02</span>
+            <button class="star" type="button" aria-pressed="false" aria-label="경품 레이더 즐겨찾기" data-fav="radar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 .9 5.7-5-2.7-5 2.7.9-5.7-4.1-4 5.7-.8L12 3.6Z"/></svg>
+            </button>
+          </div>
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 18 8"/><circle cx="12" cy="12" r="1" class="fill"/></svg>
+          </span>
+          <h3>경품 레이더</h3>
+          <p class="en">GIVEAWAY RADAR</p>
+          <p class="desc">자동으로 모으고 중복을 걸러 낸 경품·퀴즈·체험단 목록. 오늘 마감인 것부터 마감 임박순으로 확인하세요.</p>
+          <ul class="tags"><li>경품</li><li>퀴즈</li><li>체험단</li></ul>
+          <span class="go">바로 열기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </article>
+
+        <!-- 03 Sonora -->
+        <article class="card" data-id="sonora" data-name="Sonora 소노라" data-tags="백색소음 집중 수면 타이머 사운드 믹서" style="--c:#3D6E9E;--c-soft:#DCE7F1" tabindex="-1">
+          <a class="card-hit" href="https://yougyeom0-blip.github.io/sound-mixer/" target="_blank" rel="noopener" aria-label="Sonora 새 창에서 열기"></a>
+          <div class="card-top">
+            <span class="num">03</span>
+            <button class="star" type="button" aria-pressed="false" aria-label="Sonora 즐겨찾기" data-fav="sonora">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 .9 5.7-5-2.7-5 2.7.9-5.7-4.1-4 5.7-.8L12 3.6Z"/></svg>
+            </button>
+          </div>
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6.5 19v-5M10.5 19V8M14.5 19v-8M18.5 19v-3"/></svg>
+          </span>
+          <h3>Sonora <span class="ko">소노라</span></h3>
+          <p class="en">WHITE NOISE MIXER</p>
+          <p class="desc">비·모닥불·카페·파도까지 일곱 가지 소리를 겹쳐 만드는 나만의 집중 환경. 뽀모도로와 수면 타이머도 함께.</p>
+          <ul class="tags"><li>백색소음</li><li>집중</li><li>수면</li></ul>
+          <span class="go">바로 열기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </article>
+
+        <!-- 04 달빛 자장가 -->
+        <article class="card" data-id="lullaby" data-name="달빛 자장가" data-tags="자장가 수면 WAV 음악 합성" style="--c:#5A5590;--c-soft:#E3E1F1" tabindex="-1">
+          <a class="card-hit" href="https://yougyeom0-blip.github.io/lullaby/" target="_blank" rel="noopener" aria-label="달빛 자장가 새 창에서 열기"></a>
+          <div class="card-top">
+            <span class="num">04</span>
+            <button class="star" type="button" aria-pressed="false" aria-label="달빛 자장가 즐겨찾기" data-fav="lullaby">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 .9 5.7-5-2.7-5 2.7.9-5.7-4.1-4 5.7-.8L12 3.6Z"/></svg>
+            </button>
+          </div>
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z"/><path d="M16 5.5v4l2.5-1"/></svg>
+          </span>
+          <h3>달빛 자장가</h3>
+          <p class="en">MOONLIGHT LULLABY</p>
+          <p class="desc">저작권 걱정 없는 자장가를 브라우저에서 바로 합성해 들려주는 밤. 마음에 드는 곡은 WAV 파일로 저장하세요.</p>
+          <ul class="tags"><li>자장가</li><li>수면</li><li>WAV 저장</li></ul>
+          <span class="go">바로 열기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </article>
+
+        <!-- 준비 중 -->
+        <article class="card card-soon" aria-label="다음 도구 준비 중">
+          <div class="soon-in">
+            <span class="soon-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+            <h3>다음 도구를 준비 중입니다</h3>
+            <p>매일 꺼내 쓸 만한 작은 서비스를 하나씩 더해 갑니다.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <p id="emptyText">찾는 서비스가 없습니다.</p>
+        <button class="btn small" id="emptyReset" type="button">전체 서비스 보기</button>
+      </div>
+    </section>
+
+    <!-- 소개 -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about-head">
+        <p class="eyebrow">ABOUT THE LAB</p>
+        <h2 id="aboutTitle">작게 만들고,<br>오래 쓰는 것.</h2>
+        <p>달빛랩은 직접 만든 작은 서비스들을 한데 모아 두는 실험실입니다. 화려한 기능을 한꺼번에 늘리기보다, 매일 꺼내 쓸 수 있는 것부터 천천히 더해 갑니다.</p>
+      </div>
+      <ul class="principles">
+        <li>
+          <span class="p-num">01</span>
+          <h3>가입 없이, 바로</h3>
+          <p>회원가입도 앱 설치도 없습니다. 링크를 누르면 그 자리에서 바로 시작됩니다.</p>
+        </li>
+        <li>
+          <span class="p-num">02</span>
+          <h3>기기 안에만 저장</h3>
+          <p>즐겨찾기와 최근 방문은 이 브라우저에만 남습니다. 서버로 보내지 않습니다.</p>
+        </li>
+        <li>
+          <span class="p-num">03</span>
+          <h3>매일 쓰는 것부터</h3>
+          <p>쇼핑과 경품은 매일 갱신되고, 소리 도구는 필요할 때 언제든 꺼내 씁니다.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M22.6 20.9A10.2 10.2 0 0 1 11.1 9.4a10.2 10.2 0 1 0 11.5 11.5Z" fill="currentColor"/>
+            <path d="m24.4 8.2.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z" fill="currentColor" opacity=".75"/>
+          </svg>
+        </span>
+        <p><b data-site-name>달빛랩</b><span>작은 도구들의 실험실</span></p>
+      </div>
+      <nav class="foot-links" aria-label="바로가기">
+        <a href="#services">서비스</a>
+        <a href="#about">소개</a>
+        <a href="https://github.com/yougyeom0-blip" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <p class="copy">© 2026 <span data-site-name>달빛랩</span>. 가입 없이, 링크 하나로.</p>
+    </div>
+  </footer>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

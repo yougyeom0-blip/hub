@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="달빛랩">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#111a30"/>
+      <stop offset="1" stop-color="#080d1a"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="0.55" stop-color="#efd9a6"/>
+      <stop offset="1" stop-color="#c9a460"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e3bf7c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e3bf7c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <circle cx="256" cy="250" r="190" fill="url(#glow)"/>
+  <path d="M318 356a150 150 0 0 1-171-171 150 150 0 1 0 171 171Z" fill="url(#moon)"/>
+  <path d="m352 132 10.5 28.5L391 171l-28.5 10.5L352 210l-10.5-28.5L313 171l28.5-10.5L352 132Z" fill="#e9c682"/>
+  <circle cx="300" cy="300" r="9" fill="#0e1526" opacity="0.14"/>
+  <circle cx="346" cy="252" r="5" fill="#0e1526" opacity="0.1"/>
+</svg>
