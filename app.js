@@ -351,3 +351,44 @@
   renderRecent();
   apply();
 })();
+
+/* --- 홈 화면에 추가(PWA) ---------------------------------------------------
+   · 서비스 워커 등록: 첫 방문에서 앱 셸을 받아 두어, 다음부터는 오프라인에서도 열린다.
+   · beforeinstallprompt: 크롬·삼성 인터넷 등이 설치를 허용할 때만 '앱 설치' 버튼을 살짝 보여 준다.
+     (아이폰 사파리에는 이 이벤트가 없어 버튼 없이 '공유 → 홈 화면에 추가'를 쓴다.) */
+(function () {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function (err) {
+        console.warn('서비스 워커 등록에 실패했습니다:', err);
+      });
+    });
+  }
+
+  var btn = document.getElementById('installBtn');
+  var deferred = null;
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+    window.navigator.standalone === true;
+
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
+    if (btn && !standalone) btn.hidden = false;
+  });
+
+  if (btn) {
+    btn.addEventListener('click', function () {
+      if (!deferred) return;
+      deferred.prompt();
+      deferred.userChoice.then(function (choice) {
+        if (choice && choice.outcome === 'accepted' && btn) btn.hidden = true;
+        deferred = null;
+      }).catch(function () {});
+    });
+  }
+
+  window.addEventListener('appinstalled', function () {
+    if (btn) btn.hidden = true;
+    deferred = null;
+  });
+})();

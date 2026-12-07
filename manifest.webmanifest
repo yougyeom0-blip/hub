@@ -1,0 +1,29 @@
+{
+  "name": "달빛랩 · 쓸모 있는 도구들을 한곳에",
+  "short_name": "달빛랩",
+  "description": "핫딜부터 경품 레이더, 집중을 돕는 소리와 자장가까지. 가입 없이 링크 하나로 바로 쓰는 작은 도구들을 한곳에 모았습니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#F7F2EA",
+  "theme_color": "#F7F2EA",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
