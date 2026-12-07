@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<style>
+  * { margin:0; box-sizing:border-box; }
+  html,body { width:1200px; height:630px; }
+  body {
+    background:
+      radial-gradient(700px 420px at 78% 20%, rgba(227,191,124,.22), transparent 62%),
+      radial-gradient(600px 400px at 8% 90%, rgba(90,85,144,.22), transparent 65%),
+      #090f1d;
+    color:#f2eee3;
+    font-family:"Pretendard Variable",Pretendard,sans-serif;
+    padding:74px 80px;
+    display:flex; flex-direction:column; justify-content:space-between;
+    overflow:hidden; position:relative;
+  }
+  .moon { position:absolute; right:64px; top:78px; width:380px; height:380px; }
+  .moon svg { width:100%; height:100%; filter:drop-shadow(0 0 70px rgba(227,191,124,.35)); }
+  .top { display:flex; align-items:center; gap:16px; }
+  .mark { width:52px; height:52px; border-radius:16px; background:linear-gradient(150deg,#151d33,#0d1426); border:1px solid rgba(242,238,227,.14); display:grid; place-items:center; color:#e3bf7c; }
+  .mark svg { width:30px; height:30px; }
+  .brand { display:flex; flex-direction:column; line-height:1.15; }
+  .brand b { font-size:21px; font-weight:700; letter-spacing:-.01em; }
+  .brand em { font-style:normal; font-size:10px; letter-spacing:.24em; color:#8b93a6; margin-top:4px; font-weight:600; }
+  .copy { position:relative; z-index:2; }
+  .copy p.k { font-family:"Gowun Batang",serif; font-size:77px; line-height:1.24; font-weight:700; letter-spacing:-.03em; }
+  .copy p.k em { font-style:normal; color:#e3bf7c; }
+  .copy p.s { margin-top:20px; font-size:22px; color:#a4abbe; letter-spacing:-.01em; }
+  .chips { display:flex; gap:9px; margin-top:26px; }
+  .chips span { padding:8px 15px; border-radius:999px; border:1px solid rgba(242,238,227,.16); background:rgba(255,255,255,.04); font-size:13.5px; font-weight:600; color:#c8cee0; }
+  .foot { position:relative; z-index:2; display:flex; align-items:center; justify-content:space-between; border-top:1px solid rgba(242,238,227,.12); padding-top:20px; font-size:13px; color:#7d8599; }
+  .foot b { color:#a4abbe; font-weight:600; }
+  .stars i { position:absolute; background:#e3bf7c; border-radius:50%; }
+</style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true">
+    <i style="width:4px;height:4px;left:760px;top:120px;opacity:.7"></i>
+    <i style="width:3px;height:3px;left:860px;top:88px;opacity:.5"></i>
+    <i style="width:5px;height:5px;left:1040px;top:70px;opacity:.6"></i>
+    <i style="width:3px;height:3px;left:1092px;top:300px;opacity:.4"></i>
+    <i style="width:4px;height:4px;left:740px;top:420px;opacity:.35"></i>
+  </div>
+  <div class="moon" aria-hidden="true">
+    <svg viewBox="0 0 360 360" fill="none">
+      <defs>
+        <linearGradient id="g" x1="96" y1="70" x2="268" y2="300" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FFFDF4"/><stop offset=".52" stop-color="#F0D7A0"/><stop offset="1" stop-color="#CFA96A"/>
+        </linearGradient>
+        <mask id="cut"><rect width="360" height="360" fill="#fff"/><circle cx="231" cy="127" r="112" fill="#000"/></mask>
+      </defs>
+      <circle cx="180" cy="180" r="146" stroke="#e3bf7c" stroke-opacity=".2" stroke-dasharray="2 10"/>
+      <g mask="url(#cut)"><circle cx="180" cy="184" r="112" fill="url(#g)"/></g>
+    </svg>
+  </div>
+
+  <div class="top">
+    <span class="mark">
+      <svg viewBox="0 0 32 32" fill="none"><path d="M22.6 20.9A10.2 10.2 0 0 1 11.1 9.4a10.2 10.2 0 1 0 11.5 11.5Z" fill="currentColor"/><path d="m24.4 8.2.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z" fill="currentColor" opacity=".75"/></svg>
+    </span>
+    <span class="brand"><b>달빛랩</b><em>DALBIT LAB</em></span>
+  </div>
+
+  <div class="copy">
+    <p class="k">쓸모 있는 것들을,<br><em>한곳에</em> 모았습니다.</p>
+    <p class="s">가입 없이, 링크 하나로 바로 쓰는 네 가지 작은 도구</p>
+    <div class="chips"><span>오늘의 핫딜</span><span>경품 레이더</span><span>집중 사운드</span><span>달빛 자장가</span></div>
+  </div>
+
+  <div class="foot">
+    <span><b>yougyeom0-blip.github.io/hub</b></span>
+    <span>매일 꺼내 쓰는 작은 도구들</span>
+  </div>
+</body>
+</html>

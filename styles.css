@@ -617,6 +617,9 @@ html[data-theme="dark"] .ico {
   .sec-tools { align-items: stretch; width: 100%; }
   .search { width: 100%; }
   .view-tabs { align-self: flex-start; }
+  .view-tabs .tab { height: 38px; padding: 0 15px; font-size: 13px; }
+  .star { width: 40px; height: 40px; margin: -8px -10px 0 0; }
+  .star svg { width: 21px; height: 21px; }
   .facts { gap: 14px 0; margin-top: 40px; }
   .facts li { padding-right: 16px; margin-right: 16px; }
   .facts b { font-size: 21px; }

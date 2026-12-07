@@ -31,6 +31,7 @@ index.html    화면과 4개 서비스 카드
 styles.css    디자인 토큰(:root 변수)과 반응형 스타일
 app.js        SITE 설정, 테마·즐겨찾기·최근 방문·검색
 icon.svg      파비콘 · 홈 화면 아이콘
+og.png        공유 미리보기 이미지 (og-source.html에서 렌더링)
 ```
 
 ## 이름·색 바꾸기
@@ -41,9 +42,6 @@ icon.svg      파비콘 · 홈 화면 아이콘
 
 ## 배포
 
-`main` 브랜치 루트를 그대로 GitHub Pages(`legacy` 빌드)로 게시합니다. 별도 빌드 단계가 없습니다.
+`main` 브랜치 루트를 그대로 GitHub Pages(legacy 빌드)로 게시합니다. 별도 빌드 단계가 없습니다.
 
-```bash
-git push origin main
-gh api -X POST repos/yougyeom0-blip/hub/pages -f 'source[branch]=main' -f 'source[path]=/'
-```
+GitHub App 토큰에는 Pages 관리 권한이 없어(403) Pages 활성화는 저장소 **Settings → Pages → Deploy from a branch → main / (root)** 에서 했습니다. 이후 파일을 push하면 자동으로 다시 빌드됩니다.
