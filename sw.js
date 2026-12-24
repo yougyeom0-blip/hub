@@ -5,7 +5,7 @@
      뒤에서 조용히 최신 파일로 바꿔 둔다.
    · 다른 출처(CDN 폰트·스타일시트)는 가로채지 않는다.
    · VERSION 을 올리면 활성화될 때 예전 캐시를 지운다. */
-const VERSION = "dalbitlab-v3";
+const VERSION = "dalbitlab-v4";
 const SHELL = VERSION + "-shell";
 const ASSET = VERSION + "-asset";
 
