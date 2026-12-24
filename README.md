@@ -8,10 +8,10 @@
 
 | 번호 | 서비스 | 링크 | 설명 |
 |---|---|---|---|
-| 01 | 장바구니털이범 | https://yougyeom0-blip.github.io/jangbaguni/ | 쇼츠 번호별 쿠팡·토스쇼핑 최저가 바로가기 |
-| 02 | 경품 레이더 | https://yougyeom0-blip.github.io/giveaway-radar/ | 자동 수집·중복 제거 경품·퀴즈·체험단 |
-| 03 | Sonora | https://yougyeom0-blip.github.io/sound-mixer/ | 7종 백색소음 믹서 & 뽀모도로·수면 타이머 |
-| 04 | 달빛 자장가 | https://yougyeom0-blip.github.io/lullaby/ | Web Audio 합성 자장가 & WAV 저장 |
+| 01 | 당신의노래 | https://yougyeom0-blip.github.io/your-song/ | 크리스마스 캐롤·발라드·인디록·시티팝 오리지널 AI 음원 & MP3 저장 |
+| 02 | 경품 레이더 | https://yougyeom0-blip.github.io/giveaway-radar/ | 자동 수집·중복 제거 경품·퀴즈·설문 |
+| 03 | 장바구니털이범 | https://yougyeom0-blip.github.io/jangbaguni/ | 쇼츠 번호별 쿠팡·토스쇼핑 최저가 바로가기 |
+| 04 | Sonora | https://yougyeom0-blip.github.io/sound-mixer/ | 7종 백색소음 믹서 & 뽀모도로·수면 타이머 |
 
 ## 기능
 
